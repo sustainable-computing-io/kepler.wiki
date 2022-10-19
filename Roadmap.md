@@ -10,6 +10,8 @@ All these can be easily handled by the Operator pattern. For that reason, the ke
 
 Kepler targets x86 platforms in the beginning. This is due to the prolific research on power measure on x86 platforms. However, as the we gain more visibility into workflow and methodology, we are aiming to support other platforms such as s390x and ARM64. 
 
+With more and more AI/ML workload, it is important to measure GPU power consumption. We are reviewing research papers and starting to improve the GPU power estimate models.
+
 # Long Term Roadmap
 
 In the long term (12+ months)
